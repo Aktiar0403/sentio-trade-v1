@@ -1,5 +1,5 @@
 export default async function Page() {
-  const res = await fetch("/api/marketSnapshot");
+  const res = await fetch("https://your-vercel-url/api/marketSnapshot");
   const data = await res.json();
 
   return (
